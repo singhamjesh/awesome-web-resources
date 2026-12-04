@@ -718,6 +718,18 @@ Beginner-friendly web development tutorials and examples.
 Programming education and coding challenges.
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<img src="https://www.google.com/s2/favicons?domain=resources.packscena.com&sz=128" width="48" height="48" alt="" />
+<br />
+<a href="https://resources.packscena.com/"><strong>资料星球 · Resource Planet</strong> ↗</a>
+<br />
+<sub>↗ Learning Platforms</sub>
+<br />
+Chinese-language catalog of study and creative resources with category browsing and file previews; links may open Quark or Baidu, and access requirements vary.
+</td>
+<td width="50%" valign="top"></td>
+</tr>
 </table>
 
 <div align="right">

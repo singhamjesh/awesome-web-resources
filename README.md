@@ -1512,6 +1512,15 @@ Photography and stock images; check license terms.
 <br />
 SVG optimization and vector graphics.
 </td>
+<td width="50%" valign="top">
+<img src="https://www.google.com/s2/favicons?domain=queststudio.io&sz=128" width="48" height="48" alt="" />
+<br />
+<a href="https://queststudio.io/free-tools/image-edit-boundary-checker"><strong>Image Edit Boundary Checker</strong> ↗</a>
+<br />
+<sub>↗ UI, Design &amp; Graphics</sub>
+<br />
+Free visual comparison of equal-size source and edited images to flag changes outside a selected area.
+</td>
 </tr>
 </table>
 

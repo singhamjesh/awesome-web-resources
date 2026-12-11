@@ -166,6 +166,15 @@ AI infrastructure and high-performance computing technologies for AI.
 </tr>
 <tr>
 <td width="50%" valign="top">
+<img src="https://www.google.com/s2/favicons?domain=ninee.ai&sz=128" width="48" height="48" alt="" />
+<br />
+<a href="https://ninee.ai/"><strong>NineE</strong> ↗</a>
+<br />
+<sub>↗ AI Tools &amp; Discovery</sub>
+<br />
+Agentic commerce platform where you build your own AI shopping agent to discover, compare and decide across fashion, beauty, electronics, home and more. Free on web, iOS and Android, and you buy directly from each brand&#x27;s own store.
+</td>
+<td width="50%" valign="top">
 <img src="https://www.google.com/s2/favicons?domain=openai.com&sz=128" width="48" height="48" alt="" />
 <br />
 <a href="https://openai.com/"><strong>OpenAI</strong> ↗</a>
@@ -174,6 +183,8 @@ AI infrastructure and high-performance computing technologies for AI.
 <br />
 Official information about OpenAI products, research, and developer resources.
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <img src="https://www.google.com/s2/favicons?domain=poe.com&sz=128" width="48" height="48" alt="" />
 <br />
@@ -183,8 +194,6 @@ Official information about OpenAI products, research, and developer resources.
 <br />
 Access and create bots using a range of AI models.
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <img src="https://www.google.com/s2/favicons?domain=replicate.com&sz=128" width="48" height="48" alt="" />
 <br />
@@ -194,6 +203,8 @@ Access and create bots using a range of AI models.
 <br />
 Run and explore machine-learning models through hosted APIs.
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <img src="https://www.google.com/s2/favicons?domain=theresanaiforthat.com&sz=128" width="48" height="48" alt="" />
 <br />
@@ -203,8 +214,6 @@ Run and explore machine-learning models through hosted APIs.
 <br />
 Search a large directory of AI tools by task.
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <img src="https://www.google.com/s2/favicons?domain=theresanaiforthat.com&sz=128" width="48" height="48" alt="" />
 <br />
@@ -214,6 +223,8 @@ Search a large directory of AI tools by task.
 <br />
 A task-specific search page from the AI-tool directory. Treat results carefully and avoid tools intended for abuse or unauthorized access.
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <img src="https://www.google.com/s2/favicons?domain=veoaifree.com&sz=128" width="48" height="48" alt="" />
 <br />
@@ -223,6 +234,7 @@ A task-specific search page from the AI-tool directory. Treat results carefully 
 <br />
 Third-party site advertising AI video generation; verify ownership, terms, and privacy before use.
 </td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 

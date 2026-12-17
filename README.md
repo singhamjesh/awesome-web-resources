@@ -1512,6 +1512,15 @@ Photography and stock images; check license terms.
 <br />
 SVG optimization and vector graphics.
 </td>
+<td width="50%" valign="top">
+<img src="https://www.google.com/s2/favicons?domain=pixelarthive.com&sz=128" width="48" height="48" alt="" />
+<br />
+<a href="https://pixelarthive.com/"><strong>PixelArtHive</strong> ↗</a>
+<br />
+<sub>↗ UI, Design &amp; Graphics</sub>
+<br />
+Turn a raster image into pixel art with a fixed grid and palette, or scale an existing sprite without blur. Free and processed in the browser.
+</td>
 </tr>
 </table>
 

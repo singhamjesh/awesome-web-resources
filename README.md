@@ -881,6 +881,15 @@ GitHub developer profile supplied in the original list. Review public repositori
 <br />
 GitHub developer profile supplied in the original list. Review public repositories, activity, and project licenses.
 </td>
+<td width="50%" valign="top">
+<img src="https://www.google.com/s2/favicons?domain=github.com&sz=128" width="48" height="48" alt="" />
+<br />
+<a href="https://github.com/anriku-ventures/webgpu-storm-clouds"><strong>anriku-ventures/webgpu-storm-clouds</strong> ↗</a>
+<br />
+<sub>↗ 💻 GitHub Repositories &amp; Developers</sub>
+<br />
+WebGPU cloud renderer with a viewer that maps each assembled WGSL shader back to its source files.
+</td>
 </tr>
 </table>
 

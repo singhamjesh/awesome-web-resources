@@ -397,6 +397,18 @@ Visual roadmaps for developer learning paths.
 Compare image formats and optimize images for websites.
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<img src="https://www.google.com/s2/favicons?domain=thamaraiselvans2005.github.io&sz=128" width="48" height="48" alt="" />
+<br />
+<a href="https://thamaraiselvans2005.github.io/prism/#catalog-demo"><strong>Prism</strong> ↗</a>
+<br />
+<sub>↗ Developer Tools &amp; Utilities</sub>
+<br />
+Compare local translation files for missing keys and placeholder changes.
+</td>
+<td width="50%" valign="top"></td>
+</tr>
 </table>
 
 <div align="right">

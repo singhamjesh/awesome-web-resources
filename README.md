@@ -968,6 +968,17 @@ Video infrastructure, streaming, and APIs.
 Text match-cut video creation.
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<img src="https://www.lobbyclip.com/icon.svg" width="48" height="48" alt="" />
+<br />
+<a href="https://www.lobbyclip.com/"><strong>LobbyClip</strong> ↗</a>
+<br />
+<sub>↗ Video &amp; Media</sub>
+<br />
+Combines two photos into hotel-lobby duo videos; free layout previews and paid MP4 generation.
+</td>
+</tr>
 </table>
 
 <div align="right">

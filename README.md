@@ -1051,6 +1051,15 @@ Third-party game-download collection. Verify legality, file safety, and licensin
 <br />
 Current purpose not independently verified.
 </td>
+<td width="50%" valign="top">
+<img src="https://www.google.com/s2/favicons?domain=www.eattheearthguide.fyi&sz=128" width="48" height="48" alt="" />
+<br />
+<a href="https://www.eattheearthguide.fyi/"><strong>Eat the Earth Guide</strong> ↗</a>
+<br />
+<sub>↗ Games &amp; Entertainment</sub>
+<br />
+Independent English/Chinese companion with a free 15-utensil calorie calculator and 20-flavor browser-local checklist for Eat the Earth by @jakey on Patch.
+</td>
 </tr>
 </table>
 
